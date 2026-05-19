@@ -1,0 +1,17 @@
+{
+  "name": "libertai-docs-assistant-proxy",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference proxy for the LibertAI docs assistant. Plain Node.js, no framework, no vendor lock-in.",
+  "bin": {
+    "libertai-docs-proxy": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "libertai-docs-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LLM-powered docs assistant plugin for Fumadocs and VitePress, powered by LibertAI.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/libertai/docs-assistant.git"
+  },
+  "homepage": "https://github.com/libertai/docs-assistant#readme",
+  "bugs": "https://github.com/libertai/docs-assistant/issues",
+  "packageManager": "pnpm@10.25.0",
+  "scripts": {
+    "build": "pnpm -r --filter './packages/*' build",
+    "dev:fumadocs": "pnpm --filter fumadocs-demo dev",
+    "dev:vitepress": "pnpm --filter vitepress-demo dev",
+    "mock:libertai": "node tools/mock-libertai/server.mjs",
+    "verify": "node tools/verify/run.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "tsup": "^8.3.5",
+    "playwright": "^1.49.0"
+  }
+}
